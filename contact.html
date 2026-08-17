@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Camille Aubert</title>
+<meta name="description" content="Booking, press and teaching enquiries.">
+
+<meta property="og:title" content="Contact — Camille Aubert">
+<meta property="og:description" content="Booking, press and teaching enquiries.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1561014816-50ce5acb5e73?auto=format&fit=crop&w=1200&q=75">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='Georgia,serif'>&#9834;</text></svg>">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ======================= SITE HEADER =====================================
+     This block is the same on every page. Only two things differ:
+       * the home page carries data-overlay="true" (header sits over the hero
+         and turns solid on scroll); every other page uses class "is-solid".
+       * aria-current="page" marks the link for the page you are on.
+     If you add or rename a page, update this block in every .html file.
+     ========================================================================= -->
+<header class="site-header is-solid">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__name">Camille Aubert</span>
+      <span class="brand__role">Pianist</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="biography.html">Biography</a>
+      <a class="nav__link" href="concerts.html">Concerts</a>
+      <a class="nav__link" href="recordings.html">Recordings</a>
+      <a class="nav__link" href="gallery.html">Gallery</a>
+      <a class="nav__link" href="teaching.html">Teaching</a>
+      <a class="nav__link" href="press.html">Press</a>
+      <a class="nav__link" href="contact.html" aria-current="page">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <nav class="menu__list" aria-label="Mobile">
+    <a class="menu__link" href="index.html">Home</a>
+    <a class="menu__link" href="biography.html">Biography</a>
+    <a class="menu__link" href="concerts.html">Concerts</a>
+    <a class="menu__link" href="recordings.html">Recordings</a>
+    <a class="menu__link" href="gallery.html">Gallery</a>
+    <a class="menu__link" href="teaching.html">Teaching</a>
+    <a class="menu__link" href="press.html">Press</a>
+    <a class="menu__link" href="contact.html" aria-current="page">Contact</a>
+  </nav>
+  <div class="menu__foot">
+    Booking &amp; management — Cadence Artists, Paris
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ===================== PAGE HEADER ===================================== -->
+  <section class="page-head">
+    <div class="wrap">
+      <div class="page-head__inner">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h1>Get in touch</h1>
+        </div>
+        <p class="lead">Bookings, press and teaching enquiries — all reach the right desk from here.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split split--top">
+
+        <!-- ================= FORM ==========================================
+             Front end only: this demo has no mail server behind it, so the
+             form confirms on screen without sending. To make it live, point
+             the action at a form service and delete the data-demo-form
+             attribute — see the README.
+             ================================================================= -->
+        <div class="reveal">
+          <span class="eyebrow eyebrow--rule">Write a message</span>
+
+          <form class="form" data-demo-form novalidate style="margin-top:2rem">
+            <div class="form__row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subject">Enquiry type</label>
+              <select id="subject" name="subject">
+                <option>Concert booking</option>
+                <option>Festival or residency</option>
+                <option>Press and interviews</option>
+                <option>Teaching and masterclasses</option>
+                <option>Something else</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+
+            <div class="btn-row">
+              <button class="btn" type="submit">Send message</button>
+            </div>
+
+            <p class="form__status" hidden></p>
+
+            <p class="form__note">
+              This is a demonstration site — the form validates and confirms,
+              but nothing is sent.
+            </p>
+          </form>
+        </div>
+
+        <!-- ================= DETAILS ======================================= -->
+        <div class="reveal">
+          <span class="eyebrow eyebrow--rule">Direct</span>
+
+          <dl class="facts" style="margin-top:2rem">
+            <div class="facts__row">
+              <dt class="facts__key">Management</dt>
+              <dd class="facts__val">
+                <strong>Cadence Artists</strong><br>
+                Aurélie Béranger, Director<br>
+                14 rue de la Grange-aux-Belles, 75010 Paris
+              </dd>
+            </div>
+            <div class="facts__row">
+              <dt class="facts__key">Bookings</dt>
+              <dd class="facts__val">
+                <a class="link-under" href="mailto:booking@cadence-artists.example">booking@cadence-artists.example</a>
+              </dd>
+            </div>
+            <div class="facts__row">
+              <dt class="facts__key">Press</dt>
+              <dd class="facts__val">
+                <a class="link-under" href="mailto:press@cadence-artists.example">press@cadence-artists.example</a>
+              </dd>
+            </div>
+            <div class="facts__row">
+              <dt class="facts__key">Teaching</dt>
+              <dd class="facts__val">
+                <a class="link-under" href="mailto:studio@camilleaubert.example">studio@camilleaubert.example</a>
+              </dd>
+            </div>
+            <div class="facts__row">
+              <dt class="facts__key">Label</dt>
+              <dd class="facts__val">Æther Records, Geneva</dd>
+            </div>
+            <div class="facts__row">
+              <dt class="facts__key">Elsewhere</dt>
+              <dd class="facts__val">
+                <a class="link-under" href="contact.html">Instagram</a> ·
+                <a class="link-under" href="contact.html">YouTube</a> ·
+                <a class="link-under" href="contact.html">Spotify</a>
+              </dd>
+            </div>
+          </dl>
+
+          <figure class="media-frame" style="margin-top:3rem">
+            <div class="ratio-landscape">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1561014816-50ce5acb5e73?auto=format&fit=crop&w=1000&q=75"
+                   alt="Piano keys photographed in black and white">
+            </div>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= SITE FOOTER =====================================
+     Identical on every page.
+     ========================================================================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div>
+        <div class="site-footer__wordmark">Camille Aubert</div>
+        <p class="site-footer__tag">
+          Pianist. Paris. Ravel, Fauré, Debussy — and the music being written now.
+        </p>
+      </div>
+
+      <div>
+        <h4>Site</h4>
+        <div class="footer-list">
+          <a href="biography.html">Biography</a>
+          <a href="concerts.html">Concerts</a>
+          <a href="recordings.html">Recordings</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="teaching.html">Teaching</a>
+          <a href="press.html">Press</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-list">
+          <span>Cadence Artists, Paris</span>
+          <a href="mailto:booking@cadence-artists.example">booking@cadence-artists.example</a>
+          <a href="contact.html">All enquiries</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <span>&copy; <span data-year>2026</span> Camille Aubert. All rights reserved.</span>
+      <span>Photography via Unsplash — placeholder imagery for this demo.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>

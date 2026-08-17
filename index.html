@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camille Aubert — Pianist</title>
+<meta name="description" content="Camille Aubert is a French pianist based in Paris, known for her Ravel, Fauré and Debussy alongside new music written for her.">
+
+<meta property="og:title" content="Camille Aubert — Pianist">
+<meta property="og:description" content="Camille Aubert is a French pianist based in Paris, known for her Ravel, Fauré and Debussy alongside new music written for her.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1615518295470-29fa3fd5060c?auto=format&fit=crop&w=1200&q=75">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='Georgia,serif'>&#9834;</text></svg>">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ======================= SITE HEADER =====================================
+     This block is the same on every page. Only two things differ:
+       * the home page carries data-overlay="true" (header sits over the hero
+         and turns solid on scroll); every other page uses class "is-solid".
+       * aria-current="page" marks the link for the page you are on.
+     If you add or rename a page, update this block in every .html file.
+     ========================================================================= -->
+<header class="site-header" data-overlay="true">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__name">Camille Aubert</span>
+      <span class="brand__role">Pianist</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="biography.html">Biography</a>
+      <a class="nav__link" href="concerts.html">Concerts</a>
+      <a class="nav__link" href="recordings.html">Recordings</a>
+      <a class="nav__link" href="gallery.html">Gallery</a>
+      <a class="nav__link" href="teaching.html">Teaching</a>
+      <a class="nav__link" href="press.html">Press</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <nav class="menu__list" aria-label="Mobile">
+    <a class="menu__link" href="index.html" aria-current="page">Home</a>
+    <a class="menu__link" href="biography.html">Biography</a>
+    <a class="menu__link" href="concerts.html">Concerts</a>
+    <a class="menu__link" href="recordings.html">Recordings</a>
+    <a class="menu__link" href="gallery.html">Gallery</a>
+    <a class="menu__link" href="teaching.html">Teaching</a>
+    <a class="menu__link" href="press.html">Press</a>
+    <a class="menu__link" href="contact.html">Contact</a>
+  </nav>
+  <div class="menu__foot">
+    Booking &amp; management — Cadence Artists, Paris
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ===================== HERO ============================================
+       To use a different photograph, change the src on the <img> below.
+       ====================================================================== -->
+  <section class="hero">
+    <div class="hero__text">
+      <span class="eyebrow">Pianist — Paris</span>
+      <h1 class="hero__name">Camille<em>Aubert</em></h1>
+      <div class="hero__rule"></div>
+      <p class="hero__blurb">
+        French repertoire from Fauré to the present day, played for its colour,
+        its air, and the quiet daring underneath.
+      </p>
+      <div class="btn-row hero__actions">
+        <a class="btn" href="concerts.html">Upcoming concerts</a>
+        <a class="btn btn--ghost" href="recordings.html">Listen</a>
+      </div>
+    </div>
+
+    <div class="hero__media">
+      <img src="https://images.unsplash.com/photo-1615518295470-29fa3fd5060c?auto=format&fit=crop&w=1400&q=80"
+           alt="Camille Aubert seated at a grand piano, silhouetted against a tall window">
+      <span class="hero__caption">Salle Cortot, Paris</span>
+    </div>
+  </section>
+
+  <!-- ===================== STATEMENT ======================================= -->
+  <section class="section section--ruled" id="statement">
+    <div class="wrap">
+      <div class="split split--narrow-media split--top">
+        <div class="reveal">
+          <span class="eyebrow eyebrow--rule">Statement</span>
+          <p class="statement">
+            Much of what matters happens in the silences — the moment before a
+            phrase begins, and the resonance it leaves behind.
+          </p>
+        </div>
+
+        <div class="reveal stack">
+          <p>
+            Camille Aubert has spent a decade with the French repertoire and
+            keeps returning to the same question: how little can be done, and
+            still say everything? Her Ravel is unhurried, her Fauré almost
+            conversational, and both leave room for the instrument to speak.
+          </p>
+          <p>
+            Alongside that core she commissions new work — six pieces written
+            for her since 2019 — and programmes it beside the music that made
+            it possible.
+          </p>
+          <p><a class="link-arrow" href="biography.html">Read the biography</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NEXT CONCERTS ===================================
+       Only the next three dates appear here. The full list lives on
+       concerts.html — remember to update both when a date changes.
+       ====================================================================== -->
+  <section class="section section--sunk" id="concerts">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Next concerts</h2>
+        <a class="link-arrow" href="concerts.html">Full calendar</a>
+      </div>
+
+      <ul class="concerts reveal">
+        <li class="concert">
+          <div class="concert__date">12 Sep 2026</div>
+          <div>
+            <h3 class="concert__title">Recital — Miroirs</h3>
+            <div class="concert__venue">Wigmore Hall, London</div>
+          </div>
+          <div class="concert__programme">
+            <span>Ravel — Miroirs</span>
+            <span>Fauré — Nocturne No. 6</span>
+            <span>Debussy — Estampes</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="concerts.html">Tickets</a>
+          </div>
+        </li>
+
+        <li class="concert">
+          <div class="concert__date">27 Sep 2026</div>
+          <div>
+            <h3 class="concert__title">Ravel — Concerto in G</h3>
+            <div class="concert__venue">Philharmonie de Paris</div>
+          </div>
+          <div class="concert__programme">
+            <span>Orchestre National d'Île-de-France</span>
+            <span>Hélène Fournier, conductor</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="concerts.html">Tickets</a>
+          </div>
+        </li>
+
+        <li class="concert">
+          <div class="concert__date">09 Oct 2026</div>
+          <div>
+            <h3 class="concert__title">Recital — Night Pieces</h3>
+            <div class="concert__venue">Concertgebouw, Amsterdam</div>
+          </div>
+          <div class="concert__programme">
+            <span>Fauré — Nocturnes Nos. 1, 4, 13</span>
+            <span>Ligeti — Musica ricercata (exc.)</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="concerts.html">Tickets</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURED RECORDING ============================== -->
+  <section class="section" id="recording">
+    <div class="wrap">
+      <div class="split split--wide-media split--reverse">
+        <div class="reveal stack">
+          <span class="eyebrow eyebrow--rule">New recording</span>
+          <h2>Miroirs</h2>
+          <p class="lead">
+            Ravel's <em>Miroirs</em> and <em>Gaspard de la nuit</em>, recorded
+            over four nights at the Salle de Musique, La Chaux-de-Fonds.
+          </p>
+          <p>
+            Released March 2026 on Æther Records. Recorded on a 1901 Érard
+            restored by the Fondation Pleyel — an instrument with less power
+            than a modern concert grand, and a great deal more colour.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href="recordings.html">Listen</a>
+            <a class="btn btn--ghost" href="recordings.html">All recordings</a>
+          </div>
+        </div>
+
+        <figure class="media-frame reveal">
+          <div class="ratio-square">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1479118013749-9f79d55a28d0?auto=format&fit=crop&w=1000&q=75"
+                 alt="The interior of a piano — hammers, strings and dampers seen from above">
+          </div>
+          <figcaption class="media-frame__caption">Miroirs — Æther Records, 2026</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRESS BAND ====================================== -->
+  <section class="band" id="press">
+    <div class="band__bg">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1702986956144-f51b17424f1c?auto=format&fit=crop&w=1800&q=70" alt="">
+    </div>
+    <div class="wrap">
+      <div class="split split--top">
+        <blockquote class="quote reveal">
+          &ldquo;Aubert plays Ravel as though the ink were still wet — every
+          colour arriving unannounced, none of it laboured.&rdquo;
+          <cite class="quote__source">The Strand Review</cite>
+        </blockquote>
+        <blockquote class="quote reveal">
+          &ldquo;A pianist of rare stillness. She lets the instrument finish its
+          own sentences.&rdquo;
+          <cite class="quote__source">Clef Quarterly</cite>
+        </blockquote>
+      </div>
+      <p class="band__more">
+        <a class="link-arrow link-arrow--light" href="press.html">Press &amp; downloads</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== TEACHING ======================================== -->
+  <section class="section" id="teaching">
+    <div class="wrap">
+      <div class="split">
+        <figure class="media-frame reveal">
+          <div class="ratio-landscape">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1696522732406-065ef560da8c?auto=format&fit=crop&w=1000&q=75"
+                 alt="A teacher and a student seated together at a piano during a lesson">
+          </div>
+        </figure>
+
+        <div class="reveal stack">
+          <span class="eyebrow eyebrow--rule">Teaching</span>
+          <h2>Masterclasses &amp; lessons</h2>
+          <p>
+            Camille teaches at the Conservatoire à Rayonnement Régional de Lyon
+            and gives masterclasses across Europe each season. A small number of
+            private students are taken in Paris.
+          </p>
+          <p><a class="link-arrow" href="teaching.html">Teaching &amp; dates</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ENQUIRIES ======================================= -->
+  <section class="section section--sunk section--tight" id="enquiries">
+    <div class="wrap">
+      <div class="split reveal">
+        <h2 class="measure-short">Enquiries &amp; bookings</h2>
+        <div class="stack">
+          <p>
+            For concert bookings, festival programming and press requests,
+            please contact Cadence Artists in Paris — or write directly.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href="contact.html">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= SITE FOOTER =====================================
+     Identical on every page.
+     ========================================================================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div>
+        <div class="site-footer__wordmark">Camille Aubert</div>
+        <p class="site-footer__tag">
+          Pianist. Paris. Ravel, Fauré, Debussy — and the music being written now.
+        </p>
+      </div>
+
+      <div>
+        <h4>Site</h4>
+        <div class="footer-list">
+          <a href="biography.html">Biography</a>
+          <a href="concerts.html">Concerts</a>
+          <a href="recordings.html">Recordings</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="teaching.html">Teaching</a>
+          <a href="press.html">Press</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-list">
+          <span>Cadence Artists, Paris</span>
+          <a href="mailto:booking@cadence-artists.example">booking@cadence-artists.example</a>
+          <a href="contact.html">All enquiries</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <span>&copy; <span data-year>2026</span> Camille Aubert. All rights reserved.</span>
+      <span>Photography via Unsplash — placeholder imagery for this demo.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>

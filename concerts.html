@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concerts — Camille Aubert</title>
+<meta name="description" content="Upcoming and past concerts for the 2026–27 season.">
+
+<meta property="og:title" content="Concerts — Camille Aubert">
+<meta property="og:description" content="Upcoming and past concerts for the 2026–27 season.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1574551375004-f46a1d1cca53?auto=format&fit=crop&w=1200&q=75">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='Georgia,serif'>&#9834;</text></svg>">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ======================= SITE HEADER =====================================
+     This block is the same on every page. Only two things differ:
+       * the home page carries data-overlay="true" (header sits over the hero
+         and turns solid on scroll); every other page uses class "is-solid".
+       * aria-current="page" marks the link for the page you are on.
+     If you add or rename a page, update this block in every .html file.
+     ========================================================================= -->
+<header class="site-header is-solid">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__name">Camille Aubert</span>
+      <span class="brand__role">Pianist</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="biography.html">Biography</a>
+      <a class="nav__link" href="concerts.html" aria-current="page">Concerts</a>
+      <a class="nav__link" href="recordings.html">Recordings</a>
+      <a class="nav__link" href="gallery.html">Gallery</a>
+      <a class="nav__link" href="teaching.html">Teaching</a>
+      <a class="nav__link" href="press.html">Press</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <nav class="menu__list" aria-label="Mobile">
+    <a class="menu__link" href="index.html">Home</a>
+    <a class="menu__link" href="biography.html">Biography</a>
+    <a class="menu__link" href="concerts.html" aria-current="page">Concerts</a>
+    <a class="menu__link" href="recordings.html">Recordings</a>
+    <a class="menu__link" href="gallery.html">Gallery</a>
+    <a class="menu__link" href="teaching.html">Teaching</a>
+    <a class="menu__link" href="press.html">Press</a>
+    <a class="menu__link" href="contact.html">Contact</a>
+  </nav>
+  <div class="menu__foot">
+    Booking &amp; management — Cadence Artists, Paris
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ===================== PAGE HEADER ===================================== -->
+  <section class="page-head">
+    <div class="wrap">
+      <div class="page-head__inner">
+        <div>
+          <span class="eyebrow">Concerts</span>
+          <h1>Calendar</h1>
+        </div>
+        <p class="lead">Season 2026–27. For bookings and programme enquiries please contact Cadence Artists in Paris.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+
+      <!-- =================== CONCERT LIST ==================================
+           TO ADD A CONCERT: copy one <li class="concert"> block below,
+           paste it in date order, and edit the four fields — date, title,
+           venue and programme lines. Nothing else needs to change.
+           For a past concert, add class "concert--past" and delete the
+           "concert__action" block.
+           =================================================================== -->
+
+      <div class="tabs" role="tablist" data-tabs aria-label="Concert calendar">
+        <button class="tab" type="button" role="tab" id="tab-upcoming"
+                aria-controls="panel-upcoming" aria-selected="true">Upcoming</button>
+        <button class="tab" type="button" role="tab" id="tab-past"
+                aria-controls="panel-past" aria-selected="false" tabindex="-1">Past</button>
+      </div>
+
+      <div id="panel-upcoming" role="tabpanel" aria-labelledby="tab-upcoming">
+        <ul class="concerts">
+        <li class="concert">
+          <div class="concert__date">12 Sep 2026</div>
+          <div>
+            <h3 class="concert__title">Recital — Miroirs</h3>
+            <div class="concert__venue">Wigmore Hall, London</div>
+          </div>
+          <div class="concert__programme">
+            <span>Ravel — Miroirs</span>
+            <span>Fauré — Nocturne No. 6</span>
+            <span>Debussy — Estampes</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="contact.html">Tickets</a>
+          </div>
+        </li>
+        <li class="concert">
+          <div class="concert__date">27 Sep 2026</div>
+          <div>
+            <h3 class="concert__title">Ravel — Concerto in G</h3>
+            <div class="concert__venue">Philharmonie de Paris</div>
+          </div>
+          <div class="concert__programme">
+            <span>Orchestre National d'Île-de-France</span>
+            <span>Hélène Fournier, conductor</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="contact.html">Tickets</a>
+          </div>
+        </li>
+        <li class="concert">
+          <div class="concert__date">09 Oct 2026</div>
+          <div>
+            <h3 class="concert__title">Recital — Night Pieces</h3>
+            <div class="concert__venue">Concertgebouw (Kleine Zaal), Amsterdam</div>
+          </div>
+          <div class="concert__programme">
+            <span>Fauré — Nocturnes Nos. 1, 4, 13</span>
+            <span>Ligeti — Musica ricercata (exc.)</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="contact.html">Tickets</a>
+          </div>
+        </li>
+        <li class="concert">
+          <div class="concert__date">24 Oct 2026</div>
+          <div>
+            <h3 class="concert__title">Recital — Miroirs</h3>
+            <div class="concert__venue">Tonhalle, Zürich</div>
+          </div>
+          <div class="concert__programme">
+            <span>Ravel — Gaspard de la nuit</span>
+            <span>Kovač — Second Light (2025)</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="contact.html">Tickets</a>
+          </div>
+        </li>
+        <li class="concert">
+          <div class="concert__date">08 Nov 2026</div>
+          <div>
+            <h3 class="concert__title">Chamber — Fauré Quintet</h3>
+            <div class="concert__venue">Konzerthaus, Berlin</div>
+          </div>
+          <div class="concert__programme">
+            <span>with Quatuor Verlaine</span>
+            <span>Fauré — Piano Quintet No. 1</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="contact.html">Tickets</a>
+          </div>
+        </li>
+        <li class="concert">
+          <div class="concert__date">05 Dec 2026</div>
+          <div>
+            <h3 class="concert__title">Recital</h3>
+            <div class="concert__venue">Teatro La Fenice, Venice</div>
+          </div>
+          <div class="concert__programme">
+            <span>Debussy — Préludes, Book I</span>
+            <span>Laurent — Fold (2024)</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="contact.html">Tickets</a>
+          </div>
+        </li>
+        <li class="concert">
+          <div class="concert__date">17 Jan 2027</div>
+          <div>
+            <h3 class="concert__title">Recital — US debut</h3>
+            <div class="concert__venue">Weill Recital Hall, New York</div>
+          </div>
+          <div class="concert__programme">
+            <span>Ravel — Miroirs</span>
+            <span>Schumann — Waldszenen</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="contact.html">Tickets</a>
+          </div>
+        </li>
+        <li class="concert">
+          <div class="concert__date">06 Feb 2027</div>
+          <div>
+            <h3 class="concert__title">Ravel — Concerto in G</h3>
+            <div class="concert__venue">Konserthuset, Stockholm</div>
+          </div>
+          <div class="concert__programme">
+            <span>Swedish Chamber Orchestra</span>
+            <span>Mira Halvorsen, conductor</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="contact.html">Tickets</a>
+          </div>
+        </li>
+        <li class="concert">
+          <div class="concert__date">14 Mar 2027</div>
+          <div>
+            <h3 class="concert__title">Recital</h3>
+            <div class="concert__venue">Piano aux Jacobins, Toulouse</div>
+          </div>
+          <div class="concert__programme">
+            <span>Programme to be announced</span>
+          </div>
+          <div class="concert__action">
+            <a class="btn btn--ghost" href="contact.html">Tickets</a>
+          </div>
+        </li>
+        </ul>
+      </div>
+
+      <div id="panel-past" role="tabpanel" aria-labelledby="tab-past" hidden>
+        <ul class="concerts">
+        <li class="concert concert--past">
+          <div class="concert__date">18 Jun 2026</div>
+          <div>
+            <h3 class="concert__title">Recital</h3>
+            <div class="concert__venue">Festival de La Roque-d'Anthéron</div>
+          </div>
+          <div class="concert__programme">
+            <span>Ravel — Miroirs</span>
+            <span>Debussy — Estampes</span>
+          </div>
+        </li>
+        <li class="concert concert--past">
+          <div class="concert__date">30 May 2026</div>
+          <div>
+            <h3 class="concert__title">Chamber</h3>
+            <div class="concert__venue">Musikverein (Brahms-Saal), Vienna</div>
+          </div>
+          <div class="concert__programme">
+            <span>with Quatuor Verlaine</span>
+          </div>
+        </li>
+        <li class="concert concert--past">
+          <div class="concert__date">12 Apr 2026</div>
+          <div>
+            <h3 class="concert__title">Recital</h3>
+            <div class="concert__venue">Milton Court, London</div>
+          </div>
+          <div class="concert__programme">
+            <span>Fauré — Nocturnes (sel.)</span>
+          </div>
+        </li>
+        <li class="concert concert--past">
+          <div class="concert__date">08 Mar 2026</div>
+          <div>
+            <h3 class="concert__title">Recital</h3>
+            <div class="concert__venue">Palau de la Música Catalana, Barcelona</div>
+          </div>
+          <div class="concert__programme">
+            <span>Ravel — Gaspard de la nuit</span>
+          </div>
+        </li>
+        <li class="concert concert--past">
+          <div class="concert__date">21 Feb 2026</div>
+          <div>
+            <h3 class="concert__title">Recital</h3>
+            <div class="concert__venue">Elbphilharmonie (Kleiner Saal), Hamburg</div>
+          </div>
+          <div class="concert__programme">
+            <span>Schumann — Waldszenen</span>
+            <span>Kovač — Second Light</span>
+          </div>
+        </li>
+        <li class="concert concert--past">
+          <div class="concert__date">15 Jan 2026</div>
+          <div>
+            <h3 class="concert__title">Miroirs — album launch</h3>
+            <div class="concert__venue">Salle Cortot, Paris</div>
+          </div>
+          <div class="concert__programme">
+            <span>Ravel — Miroirs</span>
+          </div>
+        </li>
+        </ul>
+      </div>
+
+      <p class="form__note" style="margin-top:2.5rem">
+        Dates are occasionally subject to change — please check with the venue
+        before travelling.
+      </p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="band__bg">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1719753457285-d61d11305aff?auto=format&fit=crop&w=1800&q=70" alt="">
+    </div>
+    <div class="wrap">
+      <div class="split split--top">
+        <div class="reveal">
+          <span class="eyebrow eyebrow--rule">Booking</span>
+          <p class="statement">Available for recitals, concerto engagements and chamber projects from autumn 2027.</p>
+        </div>
+        <div class="reveal stack">
+          <p>
+            Camille is represented worldwide by Cadence Artists, Paris.
+            Programme proposals, festival enquiries and residency invitations
+            are all welcome.
+          </p>
+          <p><a class="link-arrow link-arrow--light" href="contact.html">Booking enquiries</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= SITE FOOTER =====================================
+     Identical on every page.
+     ========================================================================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div>
+        <div class="site-footer__wordmark">Camille Aubert</div>
+        <p class="site-footer__tag">
+          Pianist. Paris. Ravel, Fauré, Debussy — and the music being written now.
+        </p>
+      </div>
+
+      <div>
+        <h4>Site</h4>
+        <div class="footer-list">
+          <a href="biography.html">Biography</a>
+          <a href="concerts.html">Concerts</a>
+          <a href="recordings.html">Recordings</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="teaching.html">Teaching</a>
+          <a href="press.html">Press</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-list">
+          <span>Cadence Artists, Paris</span>
+          <a href="mailto:booking@cadence-artists.example">booking@cadence-artists.example</a>
+          <a href="contact.html">All enquiries</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <span>&copy; <span data-year>2026</span> Camille Aubert. All rights reserved.</span>
+      <span>Photography via Unsplash — placeholder imagery for this demo.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>

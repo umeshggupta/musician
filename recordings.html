@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recordings — Camille Aubert</title>
+<meta name="description" content="Discography: Miroirs, Nocturnes, Waldszenen and Aubade.">
+
+<meta property="og:title" content="Recordings — Camille Aubert">
+<meta property="og:description" content="Discography: Miroirs, Nocturnes, Waldszenen and Aubade.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1479118013749-9f79d55a28d0?auto=format&fit=crop&w=1200&q=75">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='Georgia,serif'>&#9834;</text></svg>">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ======================= SITE HEADER =====================================
+     This block is the same on every page. Only two things differ:
+       * the home page carries data-overlay="true" (header sits over the hero
+         and turns solid on scroll); every other page uses class "is-solid".
+       * aria-current="page" marks the link for the page you are on.
+     If you add or rename a page, update this block in every .html file.
+     ========================================================================= -->
+<header class="site-header is-solid">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__name">Camille Aubert</span>
+      <span class="brand__role">Pianist</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="biography.html">Biography</a>
+      <a class="nav__link" href="concerts.html">Concerts</a>
+      <a class="nav__link" href="recordings.html" aria-current="page">Recordings</a>
+      <a class="nav__link" href="gallery.html">Gallery</a>
+      <a class="nav__link" href="teaching.html">Teaching</a>
+      <a class="nav__link" href="press.html">Press</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <nav class="menu__list" aria-label="Mobile">
+    <a class="menu__link" href="index.html">Home</a>
+    <a class="menu__link" href="biography.html">Biography</a>
+    <a class="menu__link" href="concerts.html">Concerts</a>
+    <a class="menu__link" href="recordings.html" aria-current="page">Recordings</a>
+    <a class="menu__link" href="gallery.html">Gallery</a>
+    <a class="menu__link" href="teaching.html">Teaching</a>
+    <a class="menu__link" href="press.html">Press</a>
+    <a class="menu__link" href="contact.html">Contact</a>
+  </nav>
+  <div class="menu__foot">
+    Booking &amp; management — Cadence Artists, Paris
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ===================== PAGE HEADER ===================================== -->
+  <section class="page-head">
+    <div class="wrap">
+      <div class="page-head__inner">
+        <div>
+          <span class="eyebrow">Recordings</span>
+          <h1>Discography</h1>
+        </div>
+        <p class="lead">Four albums for Æther Records and Cellier Classics, 2021 to the present.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURED ALBUM ================================== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="split split--top">
+        <figure class="media-frame reveal">
+          <div class="ratio-square">
+            <img src="https://images.unsplash.com/photo-1479118013749-9f79d55a28d0?auto=format&fit=crop&w=1000&q=75" alt="Album cover for Miroirs — the interior of a piano">
+          </div>
+        </figure>
+
+        <div class="reveal stack">
+          <span class="eyebrow eyebrow--rule">Latest release</span>
+          <h2>Miroirs</h2>
+          <p class="lead">Ravel: Miroirs · Gaspard de la nuit</p>
+          <p>
+            Recorded over four nights at the Salle de Musique, La Chaux-de-Fonds,
+            on a 1901 Érard restored by the Fondation Pleyel. The instrument has
+            less power than a modern concert grand and a far wider palette —
+            <em>Ondine</em> in particular sounds like a different piece on it.
+          </p>
+          <dl class="facts">
+            <div class="facts__row">
+              <dt class="facts__key">Released</dt>
+              <dd class="facts__val">6 March 2026</dd>
+            </div>
+            <div class="facts__row">
+              <dt class="facts__key">Label</dt>
+              <dd class="facts__val">Æther Records — ÆR 214</dd>
+            </div>
+            <div class="facts__row">
+              <dt class="facts__key">Producer</dt>
+              <dd class="facts__val">Jean-Marc Ferrand</dd>
+            </div>
+          </dl>
+          <div class="btn-row">
+            <a class="btn" href="contact.html">Streaming</a>
+            <a class="btn btn--ghost" href="contact.html">Buy the disc</a>
+          </div>
+          <p class="form__note">
+            Streaming and shop links are placeholders in this demo.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DISCOGRAPHY =====================================
+       TO ADD AN ALBUM: copy one <article class="album"> block and edit the
+       image, the label/year line, the title and the subtitle.
+       ====================================================================== -->
+  <section class="section section--sunk">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Discography</h2>
+      </div>
+      <div class="grid grid--4 reveal">
+        <article class="album">
+          <div class="album__cover">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1479118013749-9f79d55a28d0?auto=format&fit=crop&w=800&q=75" alt="Album cover: the interior of a piano">
+          </div>
+          <div class="album__meta">Æther Records — 2026</div>
+          <h3 class="album__title">Miroirs</h3>
+          <div class="album__sub">Ravel: Miroirs · Gaspard de la nuit</div>
+        </article>
+        <article class="album">
+          <div class="album__cover">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1547931295-64c05303a15b?auto=format&fit=crop&w=800&q=75" alt="Album cover: a piano in black and white">
+          </div>
+          <div class="album__meta">Æther Records — 2024</div>
+          <h3 class="album__title">Nocturnes</h3>
+          <div class="album__sub">Fauré: Nocturnes Nos. 1–13 (complete)</div>
+        </article>
+        <article class="album">
+          <div class="album__cover">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1486707471592-8e7eb7e36f78?auto=format&fit=crop&w=800&q=75" alt="Album cover: a misty pine forest">
+          </div>
+          <div class="album__meta">Æther Records — 2022</div>
+          <h3 class="album__title">Waldszenen</h3>
+          <div class="album__sub">Schumann: Waldszenen · Kinderszenen</div>
+        </article>
+        <article class="album">
+          <div class="album__cover">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1717699842237-ed00f20cdab3?auto=format&fit=crop&w=800&q=75" alt="Album cover: a handwritten musical score">
+          </div>
+          <div class="album__meta">Cellier Classics — 2021</div>
+          <h3 class="album__title">Aubade</h3>
+          <div class="album__sub">New French piano music</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VIDEO =========================================== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Watch</h2>
+      </div>
+
+      <div class="grid grid--2 reveal">
+        <figure class="media-frame">
+          <div class="ratio-wide">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1519683109079-d5f539e1542f?auto=format&fit=crop&w=1000&q=75"
+                 alt="A pianist and ensemble performing on a concert platform">
+          </div>
+          <figcaption class="media-frame__caption">
+            Ravel — Une barque sur l'océan · Salle Cortot, 2026
+          </figcaption>
+        </figure>
+
+        <figure class="media-frame">
+          <div class="ratio-wide">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1571299803548-831c31e293e7?auto=format&fit=crop&w=1000&q=75"
+                 alt="An orchestra rehearsing in low light">
+          </div>
+          <figcaption class="media-frame__caption">
+            In rehearsal — Fauré Nocturne No. 6 · Lyon, 2025
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="form__note" style="margin-top:2rem">
+        These are placeholder stills. In the live site each becomes a YouTube or
+        Vimeo embed — paste the share URL in place of the image.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= SITE FOOTER =====================================
+     Identical on every page.
+     ========================================================================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div>
+        <div class="site-footer__wordmark">Camille Aubert</div>
+        <p class="site-footer__tag">
+          Pianist. Paris. Ravel, Fauré, Debussy — and the music being written now.
+        </p>
+      </div>
+
+      <div>
+        <h4>Site</h4>
+        <div class="footer-list">
+          <a href="biography.html">Biography</a>
+          <a href="concerts.html">Concerts</a>
+          <a href="recordings.html">Recordings</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="teaching.html">Teaching</a>
+          <a href="press.html">Press</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-list">
+          <span>Cadence Artists, Paris</span>
+          <a href="mailto:booking@cadence-artists.example">booking@cadence-artists.example</a>
+          <a href="contact.html">All enquiries</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <span>&copy; <span data-year>2026</span> Camille Aubert. All rights reserved.</span>
+      <span>Photography via Unsplash — placeholder imagery for this demo.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
